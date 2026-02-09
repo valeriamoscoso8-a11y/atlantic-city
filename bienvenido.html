@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bienvenido | Atlantic City Casino</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR (mantiene consistencia con tu sitio) -->
+  <nav class="navbar">
+    <h2 class="logo">Atlantic City</h2>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="juegos.html">Juegos</a></li>
+      <li><a href="ranking.html">Ranking</a></li>
+      <li><a href="soporte.html">Soporte</a></li>
+    </ul>
+    <div class="nav-auth">
+      <button class="btn-login" onclick="salir()">Cerrar sesión</button>
+    </div>
+  </nav>
+
+  <main class="welcome">
+    <div class="welcome-card">
+      <div class="welcome-badge">VIP ACCESS</div>
+      <h1>✅ Bienvenido</h1>
+      <p>
+        Acceso autorizado. Disfruta de la experiencia <b>Casino Premium</b>.
+      </p>
+      <div class="welcome-actions">
+        <a class="welcome-link" href="juegos.html">Ir a Juegos</a>
+        <a class="welcome-link" href="ranking.html">Ver Ranking</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // Protecci00f3n: si no hay sesi00f3n, vuelve al login
+    if (localStorage.getItem("ac_logged") !== "1") {
+      window.location.href = "./login.html";
+    }
+
+function salir(){
+      localStorage.removeItem("ac_logged");
+      localStorage.removeItem("ac_user");
+      window.location.href = "./index.html";
+    }
+  </script>
+</body>
+</html>

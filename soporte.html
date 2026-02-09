@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soporte | Atlantic City</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body>
+
+<!-- =========================
+        NAVBAR
+========================= -->
+<nav class="navbar">
+  <h2 class="logo">Atlantic City</h2>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="juegos.html">Juegos</a></li>
+    <li><a href="ranking.html">Ranking</a></li>
+    <li><a href="soporte.html">Soporte</a></li>
+    <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+  </ul>
+
+  <div class="nav-auth">
+    <button class="btn-login" onclick="window.location.href='perfil.html'">
+      👤 Perfil
+    </button>
+  </div>
+</nav>
+
+<!-- =========================
+        SOPORTE
+========================= -->
+<section class="support-section" id="soporte">
+
+  <!-- ENCABEZADO -->
+  <div class="support-header">
+    <h2>Centro de Soporte</h2>
+    <p>Estamos disponibles para ayudarte 24/7</p>
+  </div>
+
+  <!-- LAYOUT -->
+  <div class="support-layout">
+
+    <!-- CENTRO DE AYUDA -->
+    <div class="support-card">
+
+      <div class="support-head">
+        <span class="support-icon">
+          <i class="fa-solid fa-circle-question"></i>
+        </span>
+        <div>
+          <h3>Centro de Ayuda</h3>
+          <p class="support-mini">Respuestas rápidas a las preguntas más comunes</p>
+        </div>
+      </div>
+
+      <!-- BUSCADOR -->
+      <div class="support-search-wrap">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input
+          type="text"
+          class="support-search"
+          placeholder="Buscar en el centro de ayuda..."
+        />
+      </div>
+
+      <!-- FAQ ACORDEÓN -->
+      <div class="faq-list" id="faqList">
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-ico"><i class="fa-solid fa-user-plus"></i></span>
+            <span>¿Cómo registrarse?</span>
+          </summary>
+          <div class="faq-a">
+            Ve a <b>Iniciar sesión</b> y pulsa <b>Registrarse</b>. Completa tus datos y crea tu cuenta.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-ico"><i class="fa-solid fa-gamepad"></i></span>
+            <span>¿Cómo jugar?</span>
+          </summary>
+          <div class="faq-a">
+            Ingresa a <b>Juegos</b>, elige una máquina y presiona <b>Jugar</b>. Debes tener sesión iniciada.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-ico"><i class="fa-solid fa-key"></i></span>
+            <span>¿Olvidé mi contraseña?</span>
+          </summary>
+          <div class="faq-a">
+            Escríbenos por este formulario o por WhatsApp indicando tu usuario y DNI.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-ico"><i class="fa-solid fa-money-bill-wave"></i></span>
+            <span>¿Cómo retirar premios?</span>
+          </summary>
+          <div class="faq-a">
+            Contacta con soporte y un asesor te indicará el procedimiento según tu premio.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-ico"><i class="fa-solid fa-shield-halved"></i></span>
+            <span>¿Es seguro Atlantic City?</span>
+          </summary>
+          <div class="faq-a">
+            Sí. Usamos prácticas seguras y atención personalizada para nuestros usuarios.
+          </div>
+        </details>
+
+      </div>
+    </div>
+
+    <!-- FORMULARIO -->
+    <div class="support-card">
+
+      <div class="support-head">
+        <span class="support-icon">
+          <i class="fa-solid fa-comments"></i>
+        </span>
+        <div>
+          <h3>Atención de Reclamos</h3>
+          <p class="support-mini">Escríbenos y te responderemos lo antes posible</p>
+        </div>
+      </div>
+
+      <form class="support-form" id="supportForm">
+        <input id="supportName" type="text" placeholder="Nombre" required>
+        <input id="supportName" type="text" placeholder="DNI" required>
+        <input id="supportEmail" type="email" placeholder="Correo electrónico" required>
+        <textarea id="supportMsg" placeholder="Escribe tu mensaje..." required></textarea>
+        <button type="submit">Enviar mensaje</button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+        WHATSAPP FLOTANTE
+========================= -->
+<a
+  href="https://wa.me/51999888777?text=Hola,%20necesito%20ayuda%20con%20Atlantic%20City"
+  class="whatsapp-float"
+  target="_blank"
+  aria-label="WhatsApp"
+>
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- =========================
+        FOOTER
+========================= -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- 1) Logo + redes -->
+    <div class="footer-col">
+      <h2 class="footer-logo">ATLANTIC CITY</h2>
+
+      <div class="footer-social">
+        <a href="#" class="social-gold" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="#" class="social-gold" aria-label="X">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+        <a href="#" class="social-gold" aria-label="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+        <a href="#" class="social-gold" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- 2) Nosotros -->
+    <div class="footer-col">
+      <h4>Nosotros</h4>
+      <a href="sobre-nosotros.html">¿Qué es Atlantic City?</a>
+      <a href="#">Casino online</a>
+      <a href="#">Sports</a>
+    </div>
+
+    <!-- 3) Legales (si quieres, si no lo usas lo puedes borrar) -->
+    <div class="footer-col">
+      <h4>Legales</h4>
+      <a href="#">Design</a>
+      <a href="#">Prototyping</a>
+      <a href="#">Development features</a>
+      <a href="#">Design systems</a>
+      <a href="#">Collaboration features</a>
+      <a href="#">Design process</a>
+      <a href="#">FigJam</a>
+    </div>
+
+    <!-- 4) Ayuda -->
+   <div class="footer-col">
+  <h4>Ayuda</h4>
+  <p>📞 Tel: 01 902-0099</p>
+  <p>💬 WhatsApp: 01 902-0099</p>
+  <p>📧 Correo: soporte@atlanticcity.com</p>
+  <p>⏰ Atención: 24/7</p>
+  <a href="soporte.html#faq">❓ Preguntas frecuentes</a>
+  <a href="#">🛡️ Juego responsable</a>
+  <a href="#">🔒 Seguridad y privacidad</a>
+  <a href="#">🧾 Libro de reclamaciones</a>
+</div>
+
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

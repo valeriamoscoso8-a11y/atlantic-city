@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ranking | Atlantic City</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="juegos-page">
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <h2 class="logo">Atlantic City</h2>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="juegos.html">Juegos</a></li>
+    <li><a href="ranking.html">Ranking</a></li>
+    <li><a href="soporte.html">Soporte</a></li>
+    <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+  </ul>
+
+  <div class="nav-auth">
+<!-- PERFIL -->
+<button class="btn-login" onclick="window.location.href='perfil.html'">
+  👤 Perfil
+</button>
+</div>
+</nav>
+
+
+
+
+<!-- ===== HERO RANKING ===== -->
+<section class="ranking-hero">
+  <h1>🏆 Ranking Atlantic City</h1>
+  <p>Los mejores jugadores</p>
+
+  <div class="ranking-tabs">
+    <div class="tab active" onclick="scrollRanking()">Semanal <span>▼</span></div>
+    <div class="tab" onclick="scrollRanking()">Pocket <span>▼</span></div>
+  </div>
+</section>
+
+<!-- ===== LISTA ===== -->
+<section class="ranking-list" id="ranking">
+
+  <div class="player-card">
+    <span class="position">1</span>
+    <img src="img/img/players/p1.jpg">
+    <div class="player-info">
+      <h3>Alex Torres</h3>
+      <p>$5,000</p>
+    </div>
+  </div>
+
+  <div class="player-card">
+    <span class="position">2</span>
+    <img src="img/img/players/p2.jpg">
+    <div class="player-info">
+      <h3>Camila Rojas</h3>
+      <p>$3,500</p>
+    </div>
+  </div>
+
+  <div class="player-card">
+    <span class="position">3</span>
+    <img src="img/img/players/p3.jpg">
+    <div class="player-info">
+      <h3>Diego Salas</h3>
+      <p>$2,200</p>
+    </div>
+  </div>
+
+  <div class="player-card">
+    <span class="position">4</span>
+    <img src="img/img/players/p4.jpg">
+    <div class="player-info">
+      <h3>María López</h3>
+      <p>$1,600</p>
+    </div>
+  </div>
+
+  <div class="player-card">
+    <span class="position">5</span>
+    <img src="img/img/players/p5.jpg">
+    <div class="player-info">
+      <h3>Juan Pérez</h3>
+      <p>$1,100</p>
+    </div>
+  </div>
+
+  <div class="player-card">
+    <span class="position">6</span>
+    <img src="img/img/players/p6.jpg">
+    <div class="player-info">
+      <h3>Ana Morales</h3>
+      <p>$800</p>
+    </div>
+  </div>
+
+    <div class="player-card">
+    <span class="position">7</span>
+    <img src="img/img/players/p7.jpg">
+    <div class="player-info">
+      <h3>Carlos Vega</h3>
+      <p>$650</p>
+    </div>
+  </div>
+
+  <div class="player-card">
+    <span class="position">8</span>
+    <img src="img/img/players/p8.jpg">
+    <div class="player-info">
+      <h3>Lucía Herrera</h3>
+      <p>$520</p>
+    </div>
+  </div>
+
+  <div class="player-card">
+    <span class="position">9</span>
+    <img src="img/img/players/p9.jpg">
+    <div class="player-info">
+      <h3>Pedro Ramírez</h3>
+      <p>$410</p>
+    </div>
+  </div>
+
+  <div class="player-card">
+    <span class="position">10</span>
+    <img src="img/img/players/p10.jpg">
+    <div class="player-info">
+      <h3>Shirley Castillo</h3>
+      <p>$300</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- =========================
+        MODALES (LOGIN / REGISTRO)
+========================= -->
+
+<div class="modal" id="loginModal">
+  <div class="modal-box profile-box">
+    <span class="close" onclick="closeModals()">&times;</span>
+
+    <div class="profile-card">
+      <div class="profile-avatar">
+        <div class="avatar-circle"></div>
+        <button class="avatar-camera" type="button" aria-label="Cambiar foto">📷</button>
+      </div>
+
+      <h2 class="profile-name">Santiago Núñez Helguero</h2>
+      <p class="profile-dni">DNI 60752986</p>
+
+      <div class="profile-info">
+        <div class="row">
+          <span class="label">Sexo:</span>
+          <span class="value">Hombre</span>
+        </div>
+        <div class="row">
+          <span class="label">DNI:</span>
+          <span class="value">60752986</span>
+        </div>
+        <div class="row">
+          <span class="label">Fecha de nacimiento:</span>
+          <span class="value">18/06/2006</span>
+        </div>
+      </div>
+
+      <button class="modal-btn">Continuar</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="registerModal">
+  <span class="close" onclick="closeModals()">&times;</span>
+
+  <div class="register-container">
+    <div class="register-header">
+      <h1>ATLANTIC CITY</h1>
+      <span>CASINO & SPORTS</span>
+    </div>
+
+    <div class="steps">
+      <div class="step active">1</div>
+      <div class="line"></div>
+      <div class="step">2</div>
+      <div class="line"></div>
+      <div class="step">3</div>
+    </div>
+
+    <h2>Regístrate</h2>
+    <p class="subtitle">Completa tus datos personales:</p>
+
+    <form class="register-form" onsubmit="event.preventDefault()">
+      <input type="text" placeholder="Nombre" required>
+      <input type="text" placeholder="DNI" required>
+      <input type="password" placeholder="Crear clave" required>
+      <input type="password" placeholder="Confirmar clave" required>
+
+      <label class="terms">
+        <input type="checkbox" required>
+        Acepto los términos
+      </label>
+
+      <button class="btn-next" type="submit">SIGUIENTE</button>
+
+      <p class="login-link">
+        ¿Ya tienes una cuenta? <a href="#" onclick="openLogin()">Inicia sesión</a>
+      </p>
+    </form>
+  </div>
+</div>
+
+<!-- =========================
+        FOOTER
+========================= -->
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- 1) Logo + redes -->
+    <div class="footer-col">
+      <h2 class="footer-logo">ATLANTIC CITY</h2>
+
+      <div class="footer-social">
+        <a href="#" class="social-gold" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="#" class="social-gold" aria-label="X">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+        <a href="#" class="social-gold" aria-label="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+        <a href="#" class="social-gold" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- 2) Nosotros -->
+    <div class="footer-col">
+      <h4>Nosotros</h4>
+      <a href="sobre-nosotros.html">¿Qué es Atlantic City?</a>
+      <a href="#">Casino online</a>
+      <a href="#">Sports</a>
+    </div>
+
+    <!-- 3) Legales (si quieres, si no lo usas lo puedes borrar) -->
+    <div class="footer-col">
+      <h4>Legales</h4>
+      <a href="#">Design</a>
+      <a href="#">Prototyping</a>
+      <a href="#">Development features</a>
+      <a href="#">Design systems</a>
+      <a href="#">Collaboration features</a>
+      <a href="#">Design process</a>
+      <a href="#">FigJam</a>
+    </div>
+
+    <!-- 4) Ayuda -->
+   <div class="footer-col">
+  <h4>Ayuda</h4>
+  <p>📞 Tel: 01 902-0099</p>
+  <p>💬 WhatsApp: 01 902-0099</p>
+  <p>📧 Correo: soporte@atlanticcity.com</p>
+  <p>⏰ Atención: 24/7</p>
+  <a href="soporte.html#faq">❓ Preguntas frecuentes</a>
+  <a href="#">🛡️ Juego responsable</a>
+  <a href="#">🔒 Seguridad y privacidad</a>
+  <a href="#">🧾 Libro de reclamaciones</a>
+</div>
+
+  </div>
+</footer>
+
+
+<script>
+function scrollRanking(){
+  document.getElementById("ranking").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

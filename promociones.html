@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Atlantic City | Promociones</title>
+  <link rel="stylesheet" href="style.css"/>
+
+  <style>
+    /* Página Promociones (estilos locales) */
+    .promo-page{
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 120px 24px 70px;
+    }
+
+    .promo-hero{
+      border-radius: 28px;
+      padding: 34px 28px;
+      background: linear-gradient(180deg, rgba(255,215,0,0.08), rgba(0,0,0,0.35));
+      border: 1px solid rgba(255,215,0,0.22);
+      box-shadow: 0 22px 50px rgba(0,0,0,.55);
+      position: relative;
+      overflow: hidden;
+    }
+    .promo-hero::before{
+      content:"";
+      position:absolute;
+      inset:-2px;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(255,215,0,0.20), transparent 45%),
+        radial-gradient(circle at 85% 10%, rgba(255,200,120,0.16), transparent 45%),
+        radial-gradient(circle at 50% 110%, rgba(255,215,0,0.10), transparent 55%);
+      pointer-events:none;
+      opacity:.65;
+    }
+    .promo-hero > *{ position: relative; }
+
+    .promo-kicker{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,215,0,0.25);
+      background: rgba(0,0,0,0.35);
+      color: #ffd98e;
+      font-weight: 700;
+      letter-spacing: .5px;
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+
+    .promo-title{
+      font-size: 40px;
+      line-height: 1.05;
+      margin: 0 0 10px;
+      letter-spacing: 1px;
+    }
+
+    .promo-subtitle{
+      max-width: 760px;
+      color: rgba(255,255,255,0.86);
+      font-size: 16px;
+      line-height: 1.55;
+      margin: 0 0 22px;
+    }
+
+    .promo-cta{
+      display:flex;
+      flex-wrap:wrap;
+      gap: 12px;
+      align-items:center;
+    }
+
+    .btn-gold{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding: 12px 18px;
+      border-radius: 999px;
+      text-decoration:none;
+      font-weight: 800;
+      letter-spacing: .3px;
+      background: linear-gradient(90deg, #f7d47a, #e6b94c);
+      color: #000;
+      border: 0;
+      box-shadow: 0 14px 28px rgba(0,0,0,.45);
+      transition: transform .2s ease, box-shadow .2s ease;
+      min-width: 180px;
+    }
+    .btn-gold:hover{
+      transform: translateY(-2px);
+      box-shadow: 0 18px 40px rgba(0,0,0,.65), 0 0 18px rgba(255,215,0,.35);
+    }
+
+    .btn-ghost{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding: 12px 18px;
+      border-radius: 999px;
+      text-decoration:none;
+      font-weight: 800;
+      letter-spacing: .3px;
+      background: rgba(0,0,0,0.35);
+      color: #fff;
+      border: 1px solid rgba(255,215,0,0.25);
+      transition: transform .2s ease, box-shadow .2s ease;
+      min-width: 180px;
+    }
+    .btn-ghost:hover{
+      transform: translateY(-2px);
+      box-shadow: 0 0 18px rgba(255,215,0,.22);
+    }
+
+    .promo-nav{
+      margin: 22px 0 0;
+      display:flex;
+      flex-wrap:wrap;
+      gap: 10px;
+    }
+    .chip{
+      text-decoration:none;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(0,0,0,0.35);
+      border: 1px solid rgba(255,215,0,0.18);
+      color: rgba(255,255,255,0.9);
+      font-weight: 700;
+      font-size: 13px;
+      transition: .2s;
+    }
+    .chip:hover{
+      border-color: rgba(255,215,0,0.35);
+      box-shadow: 0 0 16px rgba(255,215,0,0.18);
+    }
+
+    .section{
+      margin-top: 34px;
+    }
+    .section-header{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap: 12px;
+      margin: 0 0 14px;
+    }
+    .section-title{
+      font-size: 22px;
+      margin: 0;
+      color: #ffd98e;
+      letter-spacing: .6px;
+    }
+    .section-desc{
+      margin: 0;
+      color: rgba(255,255,255,0.78);
+      font-size: 14px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .card{
+      border-radius: 22px;
+      padding: 18px 18px 16px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.35));
+      border: 1px solid rgba(255,215,0,0.16);
+      box-shadow: 0 14px 35px rgba(0,0,0,.55);
+      position: relative;
+      overflow: hidden;
+      transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+      min-height: 160px;
+    }
+    .card:hover{
+      transform: translateY(-4px);
+      border-color: rgba(255,215,0,0.30);
+      box-shadow: 0 22px 55px rgba(0,0,0,.7), 0 0 22px rgba(255,215,0,.15);
+    }
+
+    .card-badge{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .4px;
+      color: #000;
+      padding: 8px 10px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #f7d47a, #e6b94c);
+      margin-bottom: 12px;
+    }
+
+    .card h3{
+      margin: 0 0 8px;
+      font-size: 18px;
+    }
+    .card p{
+      margin: 0 0 14px;
+      color: rgba(255,255,255,0.82);
+      line-height: 1.45;
+      font-size: 14px;
+    }
+
+    .card-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap: 10px;
+      align-items:center;
+    }
+
+    .link{
+      text-decoration:none;
+      color: #ffd98e;
+      font-weight: 800;
+      font-size: 13px;
+    }
+    .link:hover{ text-decoration: underline; }
+
+    /* Torneos (lista tipo timeline) */
+    .tournament{
+      border-radius: 22px;
+      padding: 18px;
+      background: rgba(0,0,0,0.35);
+      border: 1px solid rgba(255,215,0,0.16);
+      box-shadow: 0 14px 35px rgba(0,0,0,.55);
+    }
+    .t-row{
+      display:flex;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .t-row:last-child{ border-bottom: 0; }
+    .t-date{
+      min-width: 130px;
+      color: rgba(255,255,255,0.75);
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .t-main h4{
+      margin: 0 0 4px;
+      font-size: 16px;
+    }
+    .t-main p{
+      margin: 0;
+      color: rgba(255,255,255,0.78);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    /* VIP levels */
+    .vip-grid{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .vip{
+      border-radius: 22px;
+      padding: 16px;
+      border: 1px solid rgba(255,215,0,0.16);
+      background: linear-gradient(180deg, rgba(255,215,0,0.06), rgba(0,0,0,0.35));
+      box-shadow: 0 14px 35px rgba(0,0,0,.55);
+    }
+    .vip h3{
+      margin: 0 0 6px;
+      font-size: 16px;
+      color: #ffd98e;
+    }
+    .vip ul{
+      margin: 10px 0 0 18px;
+      color: rgba(255,255,255,0.82);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    /* FAQ */
+    .faq{
+      border-radius: 22px;
+      padding: 16px;
+      background: rgba(0,0,0,0.35);
+      border: 1px solid rgba(255,215,0,0.16);
+      box-shadow: 0 14px 35px rgba(0,0,0,.55);
+    }
+    details{
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    details:last-child{ border-bottom: 0; }
+    summary{
+      cursor:pointer;
+      font-weight: 800;
+      color: rgba(255,255,255,0.92);
+      list-style:none;
+    }
+    summary::-webkit-details-marker{ display:none; }
+    details p{
+      margin: 10px 0 0;
+      color: rgba(255,255,255,0.78);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    /* Responsive navbar padding already, but keep hero readable */
+    @media (max-width: 650px){
+      .promo-title{ font-size: 30px; }
+      .t-date{ min-width: 110px; }
+    }
+  </style>
+</head>
+
+<body class="page-promociones">
+  <nav class="navbar">
+    <h2 class="logo">Atlantic City</h2>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="juegos.html">Juegos</a></li>
+      <li><a href="maquinas.html">Máquinas</a></li>
+      <li><a href="ranking.html">Ranking</a></li>
+      <li><a href="soporte.html">Soporte</a></li>
+      <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+    </ul>
+  </nav>
+
+  <main class="promo-page">
+    <!-- HERO -->
+    <section class="promo-hero" id="top">
+      <div class="promo-kicker">✨ Promoción del mes • VIP</div>
+      <h1 class="promo-title">PROMOCIONES</h1>
+      <p class="promo-subtitle">
+        Bonos, torneos y premios sorpresa con un look VIP. Explora las promociones activas y entra a participar con un clic.
+      </p>
+
+      <div class="promo-cta">
+        <a class="btn-gold" href="#bonos">Ver bonos</a>
+        <a class="btn-ghost" href="#torneos">Ver torneos</a>
+        <a class="btn-ghost" href="#terminos">Términos</a>
+      </div>
+
+      <div class="promo-nav" aria-label="Accesos rápidos">
+        <a class="chip" href="#bonos">💰 Bonos & Recargas</a>
+        <a class="chip" href="#torneos">🏆 Torneos</a>
+        <a class="chip" href="#drops">🎁 Drops & Sorpresas</a>
+        <a class="chip" href="#vip">👑 Club VIP</a>
+        <a class="chip" href="#faq">❓ FAQ</a>
+      </div>
+    </section>
+
+    <!-- BONOS -->
+    <section class="section" id="bonos">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">💰 Bonos y recargas</h2>
+          <p class="section-desc">Promos clásicas que la gente entiende y usa: más saldo, más giros, más oportunidades.</p>
+        </div>
+      </div>
+      
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-badge">🎁 Nuevo</div>
+          <h3>Bono de bienvenida</h3>
+          <p>Duplica tu primera recarga y recibe giros de cortesía. Ideal para empezar con ventaja.</p>
+          <div class="card-actions">
+            <a class="btn-gold" href="#">Activar</a>
+            <a class="link" href="#terminos">Ver condiciones</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-badge">🔥 24h</div>
+          <h3>Recarga Flash</h3>
+          <p>Un extra por tiempo limitado. Perfecto para cuando quieres jugar más con el mismo depósito.</p>
+          <div class="card-actions">
+            <a class="btn-gold" href="#">Ver ahora</a>
+            <a class="link" href="#terminos">Condiciones</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-badge">💸 Semanal</div>
+          <h3>Cashback VIP</h3>
+          <p>Recibe un porcentaje de devolución semanal según tu actividad. Sube de nivel para mejorar el beneficio.</p>
+          <div class="card-actions">
+            <a class="btn-gold" href="#vip">Ver niveles</a>
+            <a class="link" href="#terminos">Condiciones</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-badge">🎂 Especial</div>
+          <h3>Bono de cumpleaños</h3>
+          <p>Un regalo sorpresa cuando llegue tu día. Porque el VIP se celebra como se debe.</p>
+          <div class="card-actions">
+            <a class="btn-gold" href="#">Solicitar</a>
+            <a class="link" href="#terminos">Condiciones</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TORNEOS -->
+    <section class="section" id="torneos">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🏆 Torneos y rankings</h2>
+          <p class="section-desc">Competencias que impulsan el “quiero ganar”: premios visibles + fechas claras.</p>
+        </div>
+      </div>
+
+      <div class="tournament" role="list">
+        <div class="t-row" role="listitem">
+          <div class="t-date">Lunes a Domingo</div>
+          <div class="t-main">
+            <h4>Torneo semanal de tragamonedas</h4>
+            <p>Acumula puntos jugando slots. Top jugadores se reparten premios. <a class="link" href="#">Ver tabla</a></p>
+          </div>
+        </div>
+        <div class="t-row" role="listitem">
+          <div class="t-date">Diario</div>
+          <div class="t-main">
+            <h4>Reto del día</h4>
+            <p>Completa una misión simple (tiempo de juego o giros) para desbloquear un premio. <a class="link" href="#">Ver misión</a></p>
+          </div>
+        </div>
+        <div class="t-row" role="listitem">
+          <div class="t-date">Mensual</div>
+          <div class="t-main">
+            <h4>Ranking mensual VIP</h4>
+            <p>Sube posiciones por actividad. Beneficios extra para niveles VIP. <a class="link" href="#vip">Ver VIP</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DROPS -->
+    <section class="section" id="drops">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🎁 Drops & Sorpresas</h2>
+          <p class="section-desc">Promos de curiosidad: premios aleatorios, cajas sorpresa y “happy hours”.</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-badge">🎉 Sorpresa</div>
+          <h3>Drops aleatorios</h3>
+          <p>En cualquier momento puede caer un premio. Solo por estar jugando. Mantente activo.</p>
+          <div class="card-actions">
+            <a class="btn-gold" href="#">Participar</a>
+            <a class="link" href="#terminos">Condiciones</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-badge">🧰 Diario</div>
+          <h3>Cofre del día</h3>
+          <p>Abre tu cofre diario y recibe un beneficio sorpresa. Ideal para volver todos los días.</p>
+          <div class="card-actions">
+            <a class="btn-gold" href="#">Abrir cofre</a>
+            <a class="link" href="#terminos">Condiciones</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-badge">⏰ Horario</div>
+          <h3>Happy Hour VIP</h3>
+          <p>En un horario especial suben las recompensas. Activa la promo y aprovecha el boost.</p>
+          <div class="card-actions">
+            <a class="btn-gold" href="#">Ver horario</a>
+            <a class="link" href="#terminos">Condiciones</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- VIP -->
+    <section class="section" id="vip">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">👑 Club VIP</h2>
+          <p class="section-desc">El toque premium: niveles, beneficios claros y promos exclusivas.</p>
+        </div>
+      </div>
+
+      <div class="vip-grid">
+        <div class="vip">
+          <h3>Bronce</h3>
+          <ul>
+            <li>Acceso a misiones diarias</li>
+            <li>Promos de recarga estándar</li>
+            <li>Cofre diario</li>
+          </ul>
+        </div>
+        <div class="vip">
+          <h3>Plata</h3>
+          <ul>
+            <li>Cashback semanal mejorado</li>
+            <li>Happy Hour con boost</li>
+            <li>Prioridad en sorteos</li>
+          </ul>
+        </div>
+        <div class="vip">
+          <h3>Oro</h3>
+          <ul>
+            <li>Bonos exclusivos de fin de semana</li>
+            <li>Premios especiales en torneos</li>
+            <li>Atención prioritaria</li>
+          </ul>
+        </div>
+        <div class="vip">
+          <h3>Diamante</h3>
+          <ul>
+            <li>Promos VIP privadas</li>
+            <li>Regalos sorpresa</li>
+            <li>Mejor cashback + beneficios</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TERMINOS -->
+    <section class="section" id="terminos">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">📌 Términos y condiciones</h2>
+          <p class="section-desc">Texto simple para confianza (puedes editarlo según tus reglas reales).</p>
+        </div>
+      </div>
+
+      <div class="faq">
+        <p style="color: rgba(255,255,255,0.78); font-size: 13px; line-height: 1.6; margin:0;">
+          Las promociones pueden variar por fecha, disponibilidad y nivel VIP. Algunas ofertas tienen vigencia limitada,
+          requisitos mínimos de recarga y/o condiciones de apuesta. En caso de dudas, revisa la sección de FAQ o contáctanos
+          en Soporte.
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">❓ Preguntas frecuentes</h2>
+          <p class="section-desc">Respuesta rápida para que confíen y hagan clic en “Activar”.</p>
+        </div>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>¿Cómo activo una promoción?</summary>
+          <p>Entra a la promo y presiona <b>Activar</b>. Si requiere recarga, te lo indicará antes de confirmar.</p>
+        </details>
+        <details>
+          <summary>¿Puedo usar más de una promo al mismo tiempo?</summary>
+          <p>Depende de la promoción. Algunas se combinan y otras no. Revisa las condiciones de cada oferta.</p>
+        </details>
+        <details>
+          <summary>¿Qué es el Club VIP?</summary>
+          <p>Son niveles por actividad. Mientras más juegas, más beneficios desbloqueas (cashback, bonos y promos exclusivas).</p>
+        </details>
+        <details>
+          <summary>¿Dónde consulto soporte?</summary>
+          <p>Entra a <a class="link" href="soporte.html">Soporte</a> y escríbenos. Te ayudamos con activación, vigencia y condiciones.</p>
+        </details>
+      </div>
+
+      <div style="margin-top:16px; display:flex; gap:12px; flex-wrap:wrap;">
+        <a class="btn-gold" href="maquinas.html">Ir a máquinas</a>
+        <a class="btn-ghost" href="#top">Volver arriba</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

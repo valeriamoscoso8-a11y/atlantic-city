@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Atlantic City | Perfil</title>
+  <link rel="stylesheet" href="style.css"/>
+
+  <style>
+    .perfil-page{
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 120px 24px 70px;
+    }
+
+    .perfil-card{
+      border-radius: 28px;
+      padding: 26px;
+      background: linear-gradient(180deg, rgba(255,215,0,0.08), rgba(0,0,0,0.55));
+      border: 1px solid rgba(255,215,0,0.22);
+      box-shadow: 0 22px 50px rgba(0,0,0,.55);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .perfil-card::before{
+      content:"";
+      position:absolute;
+      inset:-2px;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(255,215,0,0.22), transparent 45%),
+        radial-gradient(circle at 85% 10%, rgba(255,200,120,0.14), transparent 45%),
+        radial-gradient(circle at 50% 110%, rgba(255,215,0,0.10), transparent 55%);
+      pointer-events:none;
+      opacity:.7;
+    }
+
+    .perfil-card > *{ position: relative; z-index: 2; }
+
+    .perfil-top{
+      display:flex;
+      gap: 18px;
+      align-items:center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .perfil-title{
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 1px;
+      color: #fff;
+      text-shadow: 0 6px 18px rgba(0,0,0,.9);
+    }
+
+    .btn-gold{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding: 12px 18px;
+      border-radius: 999px;
+      text-decoration:none;
+      font-weight: 900;
+      letter-spacing: .6px;
+      background: linear-gradient(90deg, #f7d47a, #e6b94c);
+      color: #000;
+      border: 0;
+      cursor: pointer;
+      box-shadow: 0 14px 28px rgba(0,0,0,.45);
+      transition: transform .2s ease, box-shadow .2s ease;
+      min-width: 180px;
+    }
+    .btn-gold:hover{
+      transform: translateY(-2px);
+      box-shadow: 0 18px 40px rgba(0,0,0,.65), 0 0 18px rgba(255,215,0,.35);
+    }
+
+    .btn-ghost{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding: 12px 18px;
+      border-radius: 999px;
+      text-decoration:none;
+      font-weight: 900;
+      letter-spacing: .6px;
+      background: rgba(0,0,0,0.35);
+      color: #fff;
+      border: 1px solid rgba(255,215,0,0.25);
+      cursor: pointer;
+      min-width: 180px;
+    }
+
+    .perfil-grid{
+      display:grid;
+      grid-template-columns: 260px 1fr;
+      gap: 18px;
+      margin-top: 14px;
+    }
+
+    .avatar{
+      border-radius: 22px;
+      padding: 18px;
+      background: rgba(0,0,0,0.35);
+      border: 1px solid rgba(255,215,0,0.16);
+      text-align:center;
+    }
+    .circle{
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin: 0 auto 12px;
+      background: radial-gradient(circle at 30% 30%, rgba(255,215,0,0.35), rgba(0,0,0,0.75));
+      border: 2px solid rgba(255,215,0,0.30);
+      box-shadow: 0 0 25px rgba(255,215,0,0.12);
+    }
+    .vip-badge{
+      display:inline-flex;
+      gap: 8px;
+      align-items:center;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-weight: 900;
+      font-size: 12px;
+      color: #000;
+      background: linear-gradient(90deg, #f7d47a, #e6b94c);
+    }
+
+    .info{
+      border-radius: 22px;
+      padding: 18px;
+      background: rgba(0,0,0,0.35);
+      border: 1px solid rgba(255,215,0,0.16);
+    }
+
+    .row{
+      display:flex;
+      justify-content:space-between;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      color: rgba(255,255,255,0.9);
+      font-weight: 700;
+    }
+    .row:last-child{ border-bottom: 0; }
+    .label{ color: rgba(255,255,255,0.75); font-weight: 800; }
+    .value{ color: rgba(255,255,255,0.95); }
+
+    @media (max-width: 800px){
+      .perfil-grid{ grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar">
+    <h2 class="logo">Atlantic City</h2>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="juegos.html">Juegos</a></li>
+      <li><a href="maquinas.html">Máquinas</a></li>
+      <li><a href="ranking.html">Ranking</a></li>
+      <li><a href="soporte.html">Soporte</a></li>
+    </ul>
+    <div class="nav-auth">
+      <a class="btn-ghost" href="promociones.html">Promociones</a>
+    </div>
+  </nav>
+
+  <main class="perfil-page">
+    <section class="perfil-card">
+      <div class="perfil-top">
+        <h1 class="perfil-title">👤 Mi Perfil VIP</h1>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a class="btn-ghost" href="maquinas.html">Ir a Máquinas</a>
+          <button class="btn-gold" id="btnLogout">Cerrar sesión</button>
+        </div>
+      </div>
+
+      <div class="perfil-grid">
+        <aside class="avatar">
+          <div class="circle"></div>
+          <div class="vip-badge">👑 VIP • Activo</div>
+          <p style="margin:12px 0 0; color:rgba(255,255,255,0.8); font-weight:700;">
+            Beneficios exclusivos y promos premium.
+          </p>
+        </aside>
+
+        <section class="info">
+          <div class="row"><span class="label">Nombre</span><span class="value" id="pNombre">—</span></div>
+          <div class="row"><span class="label">DNI</span><span class="value" id="pDni">—</span></div>
+          <div class="row"><span class="label">Sexo</span><span class="value" id="pSexo">—</span></div>
+          <div class="row"><span class="label">Nacimiento</span><span class="value" id="pNac">—</span></div>
+          <div class="row"><span class="label">Nivel</span><span class="value" id="pNivel">Oro</span></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // 1) Si no hay sesión, manda a login
+    const userRaw = localStorage.getItem("ac_user");
+    if (!userRaw) {
+      window.location.href = "login.html";
+    } else {
+      // 2) Si hay sesión, muestra datos
+      const user = JSON.parse(userRaw);
+
+      document.getElementById("pNombre").textContent = user.nombre || "—";
+      document.getElementById("pDni").textContent = user.dni || "—";
+      document.getElementById("pSexo").textContent = user.sexo || "—";
+      document.getElementById("pNac").textContent = user.nacimiento || "—";
+      document.getElementById("pNivel").textContent = user.nivel || "Oro";
+    }
+
+    // 3) Logout
+    document.getElementById("btnLogout").addEventListener("click", () => {
+      localStorage.removeItem("ac_user");
+      window.location.href = "index.html";
+    });
+  </script>
+</body>
+</html>

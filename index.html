@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>Atlantic City Casino</title>
+<link href="style.css" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+<!-- =========================
+        HERO / BANNER
+========================= -->
+<header class="hero">
+<!-- BARRA SUPERIOR -->
+<nav class="navbar">
+<h2 class="logo">Atlantic City</h2>
+
+<ul class="nav-links">
+<li><a href="index.html">Inicio</a></li>
+<li><a href="juegos.html">Juegos</a></li>
+<li><a href="ranking.html">Ranking</a></li>
+<li><a href="soporte.html">Soporte</a></li>
+<li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+</ul>
+
+<div class="nav-auth">
+<!-- PERFIL -->
+<button class="btn-login" onclick="window.location.href='perfil.html'">
+  👤 Perfil
+</button>
+</div>
+</nav>
+
+<!-- IMAGEN -->
+<img alt="casino-hero" class="hero-img" src="img/img/hero/casino-hero.jpg"/>
+</header>
+
+<!-- =========================
+        SECCIÓN JUEGOS
+========================= -->
+<section class="games-section home-games" id="juegos">
+
+<div class="game-tabs-bar">
+<div class="game-tabs">
+<button class="game-tab active" type="button"><span class="tab-ico">🚀</span> Crash</button>
+<button class="game-tab" type="button"><span class="tab-ico">🃏</span> Póker</button>
+<button class="game-tab" type="button"><span class="tab-ico">🎁</span> Promociones</button>
+<button class="game-tab" type="button"><span class="tab-ico">🏆</span> Beneficios</button>
+</div>
+
+<div class="game-search">
+<input aria-label="Buscar juegos" placeholder="Buscar juegos" type="text"/>
+<span class="search-ico">🔍</span>
+</div>
+</div>
+
+<h2 class="games-title">Nuestros Juegos</h2>
+<p class="games-subtitle">Explora nuestras categorías disponibles</p>
+
+<div class="games-grid">
+<div class="game-card">
+<img alt="Baccarat" class="game-img" src="img/juegos/baccarat.jpg"/>
+<h3>🎴 Baccarat</h3>
+<p>Elegancia y emoción en cada ronda</p>
+<button>Ver juegos</button>
+</div>
+
+<div class="game-card">
+<img alt="Poker" class="game-img" src="img/juegos/poker.jpg"/>
+<h3>🃏 Poker</h3>
+<p>Clásicos y modernos</p>
+<button>Ver juegos</button>
+</div>
+
+<div class="game-card">
+<img alt="Ruleta" class="game-img" src="img/juegos/ruleta.jpg"/>
+<h3>🎲 Ruleta</h3>
+<p>Europea, americana y más</p>
+<button>Ver juegos</button>
+</div>
+
+<div class="game-card">
+<img alt="Blackjack" class="game-img" src="img/juegos/blackjack.jpg"/>
+<h3>♠ Blackjack</h3>
+<p>Mesas en vivo</p>
+<button>Ver juegos</button>
+</div>
+
+<div class="game-card">
+<img alt="Apuestas deportivas" class="game-img" src="img/juegos/apuestas-deportivas.jpg"/>
+<h3>🔥 Apuestas deportivas</h3>
+<p>Juegos instantáneos</p>
+<button>Ver juegos</button>
+</div>
+
+<div class="game-card">
+<img alt="Big Six" class="game-img" src="img/juegos/big-six.jpg"/>
+<h3>🎡 Big Six</h3>
+<p>Gira la rueda y prueba tu suerte</p>
+<button>Ver juegos</button>
+</div>
+</div>
+
+<!-- PROMOS HOME -->
+<section class="home-promos" id="promos">
+<h2>Promociones</h2>
+<p>Beneficios y premios para que juegues a lo grande</p>
+
+<div class="home-promos-grid">
+<div class="home-promo-card">
+<img alt="Millón City" src="img/millon-city.png"/>
+<h3>Millón City</h3>
+<a href="juegos.html#promociones">Ver más</a>
+</div>
+
+<div class="home-promo-card">
+<img alt="Torneo de Mesas" src="img/torneo-mesas.png"/>
+<h3>Torneo de Mesas</h3>
+<a href="juegos.html#promociones">Ver más</a>
+</div>
+
+<div class="home-promo-card">
+<img alt="VIP Royal" src="img/vip-royal.png"/>
+<h3>VIP Royal</h3>
+<a href="juegos.html#promociones">Ver más</a>
+</div>
+</div>
+</section>
+</section>
+
+<!-- =========================
+        FOOTER
+========================= -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- 1) Logo + redes -->
+    <div class="footer-col">
+      <h2 class="footer-logo">ATLANTIC CITY</h2>
+
+      <div class="footer-social">
+        <a href="#" class="social-gold" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="#" class="social-gold" aria-label="X">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+        <a href="#" class="social-gold" aria-label="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+        <a href="#" class="social-gold" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- 2) Nosotros -->
+    <div class="footer-col">
+      <h4>Nosotros</h4>
+      <a href="sobre-nosotros.html">¿Qué es Atlantic City?</a>
+      <a href="#">Casino online</a>
+      <a href="#">Sports</a>
+    </div>
+
+    <!-- 3) Legales (si quieres, si no lo usas lo puedes borrar) -->
+    <div class="footer-col">
+      <h4>Legales</h4>
+      <a href="#">Design</a>
+      <a href="#">Prototyping</a>
+      <a href="#">Development features</a>
+      <a href="#">Design systems</a>
+      <a href="#">Collaboration features</a>
+      <a href="#">Design process</a>
+      <a href="#">FigJam</a>
+    </div>
+
+    <!-- 4) Ayuda -->
+    <div class="footer-col">
+  <h4>Ayuda</h4>
+  <p>📞 Tel: 01 902-0099</p>
+  <p>💬 WhatsApp: 01 902-0099</p>
+  <p>📧 Correo: soporte@atlanticcity.com</p>
+  <p>⏰ Atención: 24/7</p>
+  <a href="soporte.html#faq">❓ Preguntas frecuentes</a>
+  <a href="#">🛡️ Juego responsable</a>
+  <a href="#">🔒 Seguridad y privacidad</a>
+  <a href="#">🧾 Libro de reclamaciones</a>
+</div>
+
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

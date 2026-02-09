@@ -1,0 +1,8 @@
+{
+  "name": "atlantic-city-3-web-con-api",
+  "private": true,
+  "dependencies": {
+    "@supabase/supabase-js": "^2.0.0",
+    "bcryptjs": "^2.4.3"
+  }
+}

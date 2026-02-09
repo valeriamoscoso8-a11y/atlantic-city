@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>Atlantic City | Juegos</title>
+<link href="style.css" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- ✅ Fondo general aplicado -->
+<style>
+    body.juegos-page {
+      margin: 0;
+      padding: 0;
+      background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("img/img/fondos/banner-juegos.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+
+    /* Evita que el HERO tape el resto */
+    .promo-hero-main { background-image: none !important; }
+  </style>
+</head>
+<body class="juegos-page juegos-page">
+<nav class="navbar">
+<h2 class="logo">Atlantic City</h2>
+<ul class="nav-links">
+<li><a href="index.html">Inicio</a></li>
+<li><a href="juegos.html">Juegos</a></li>
+<li><a href="ranking.html">Ranking</a></li>
+<li><a href="soporte.html">Soporte</a></li>
+<li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+</ul>
+<div class="nav-auth">
+<!-- PERFIL -->
+<button class="btn-login" onclick="window.location.href='perfil.html'">
+  👤 Perfil
+</button>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="promo-hero">
+<div class="promo-hero-main">
+<div class="promo-hero-overlay"></div>
+<div class="promo-hero-content">
+<div class="promo-hero-text">
+<h1>Juega y gana a lo grande</h1>
+<p>Los mejores juegos de casino en un solo lugar</p>
+<a class="promo-hero-btn" href="#juegos">Ver más</a>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================
+        LISTA DE JUEGOS
+========================= -->
+<section class="games-section" id="juegos">
+<div class="games-strip">
+<div class="games-strip-bar">
+
+  <div class="games-strip-left">
+    <span class="games-strip-icon">🎰</span>
+    <h2>Máquinas</h2>
+
+    <div class="games-strip-controls">
+      <button class="games-arrow" id="gamesPrev">‹</button>
+      <button class="games-arrow" id="gamesNext">›</button>
+    </div>
+  </div>
+
+  <a href="maquinas.html" class="games-ver-mas">VER MÁS</a>
+
+</div>
+<div class="games-carousel-wrap">
+<div class="games-carousel" id="gamesCarousel">
+<a class="slot-item" href="#"><img alt="Juego" src="img/img-juegos/golden-egypt.jpg"/><span class="slot-play">Jugar</span></a>
+<a class="slot-item" href="#"><img alt="Juego" src="img/img-juegos/sweet-bonanza.jpg"/><span class="slot-play">Jugar</span></a>
+<a class="slot-item" href="#"><img alt="Juego" src="img/img-juegos/4crazy-cluckers.jpg"/><span class="slot-play">Jugar</span></a>
+<a class="slot-item" href="#"><img alt="Juego" src="img/img-juegos/shining-crown.jpg"/><span class="slot-play">Jugar</span></a>
+<a class="slot-item" href="#"><img alt="Juego" src="img/img-juegos/le-bandit.jpg"/><span class="slot-play">Jugar</span></a>
+<a class="slot-item" href="#"><img alt="Juego" src="img/img-juegos/vault-looter.jpg"/><span class="slot-play">Jugar</span></a>
+<a class="slot-item" href="#"><img alt="Juego" src="img/img-juegos/fish-tales.jpg"/><span class="slot-play">Jugar</span></a>
+<a class="slot-item" href="#"><img alt="Juego" src="img/img-juegos/loco-habanero.jpg"/><span class="slot-play">Jugar</span></a>
+<a class="slot-item" href="#"><img alt="Juego" src="img/img-juegos/Aztec-Clusters.jpg"/><span class="slot-play">Jugar</span></a>
+<a class="slot-item" href="#"><img alt="Juego" src="img/img-juegos/Coin-Strike.jpg"/><span class="slot-play">Jugar</span></a>
+<a class="slot-item" href="#"><img alt="Juego" src="img/img-juegos/fortune-house.jpg"/><span class="slot-play">Jugar</span></a>
+<a class="slot-item" href="#"><img alt="Juego" src="img/img-juegos/fire-joker.jpg"/><span class="slot-play">Jugar</span></a>
+<a class="slot-item" href="#"><img alt="Juego" src="img/img-juegos/mines.jpg"/><span class="slot-play">Jugar</span></a>
+<a class="slot-item" href="#"><img alt="Juego" src="img/img-juegos/inca-gold.jpg"/><span class="slot-play">Jugar</span></a>
+
+</div>
+</div>
+</section>
+<!-- ================= PROMOCIONES ================= -->
+<section class="promo-section" id="promociones">
+<!-- ===== TITULO PREMIUM ===== -->
+<div class="promo-title-box">
+<span></span>
+<h1>PROMOCIONES</h1>
+<span></span>
+</div>
+
+<!-- ===== CONTENEDOR CARRUSEL ===== -->
+<div class="promo-carousel-wrapper">
+<button class="promo-arrow left">❮</button>
+<div class="promo-carousel" id="promoPromoCarousel">
+<!-- MILLÓN CITY -->
+<div class="promo-card">
+<div class="promo-diamond">
+<img alt="Millón City" src="img/millon-city.png"/>
+</div>
+<div class="promo-header"></div>
+<div class="promo-body">
+<h3>Repartimos más de</h3>
+<h1>S/ 2’000,000</h1>
+<p>Gana todas las semanas</p>
+<a href="#">Ver más</a>
+</div>
+</div>
+<!-- TORNEO DE MESAS -->
+<div class="promo-card">
+<div class="promo-diamond">
+<img alt="Torneo de Mesas" src="img/torneo-mesas.png"/>
+</div>
+<div class="promo-header"></div>
+<div class="promo-body">
+<h1>S/ 100,000</h1>
+<p>en premios este mes</p>
+<a href="#">Ver más</a>
+</div>
+</div>
+<!-- DROPS & WINS -->
+<div class="promo-card">
+<div class="promo-diamond">
+<img alt="Drops &amp; Wins" src="img/drops-wins.png"/>
+</div>
+<div class="promo-header"></div>
+<div class="promo-body">
+<h3>¡Participa por el pozo millonario!</h3>
+<p>Premios y torneos diarios</p>
+<a href="#">Ver más</a>
+</div>
+</div>
+<!-- DELIVERY -->
+<div class="promo-card">
+<div class="promo-diamond">
+<img alt="Delivery Atlantic" src="img/delivery.png"/>
+</div>
+<div class="promo-header"></div>
+<div class="promo-body">
+<h3>¡Te engreímos en casa!</h3>
+<p>Fines de semana</p>
+<a href="#">Ver más</a>
+</div>
+</div>
+<!-- VIP ROYAL -->
+<div class="promo-card">
+<div class="promo-diamond">
+<img alt="VIP Royal" src="img/vip-royal.png"/>
+</div>
+<div class="promo-header"></div>
+<div class="promo-body">
+<h1>S/ 210,000</h1>
+<p>en premios</p>
+<a href="#">Ver más</a>
+</div>
+</div>
+</div>
+<button class="promo-arrow right">❯</button>
+</div>
+</section>
+
+<div class="promos-ver-todas">
+  <a href="promociones.html" class="btn-ver-mas-outline">
+    VER TODAS LAS PROMOCIONES
+  </a>
+</div>
+
+<!-- =========================
+        MODALES (LOGIN / REGISTRO)
+========================= -->
+<div class="modal" id="loginModal">
+<div class="modal-box profile-box">
+<span class="close" onclick="closeModals()">×</span>
+<div class="profile-card">
+<div class="profile-avatar">
+<div class="avatar-circle"></div>
+<button aria-label="Cambiar foto" class="avatar-camera" type="button">📷</button>
+</div>
+<h2 class="profile-name">Santiago Núñez Helguero</h2>
+<p class="profile-dni">DNI 60752986</p>
+<div class="profile-info">
+<div class="row">
+<span class="label">Sexo:</span>
+<span class="value">Hombre</span>
+</div>
+<div class="row">
+<span class="label">DNI:</span>
+<span class="value">60752986</span>
+</div>
+<div class="row">
+<span class="label">Fecha de nacimiento:</span>
+<span class="value">18/06/2006</span>
+</div>
+</div>
+<button class="modal-btn">Continuar</button>
+</div>
+</div>
+</div>
+<div class="modal" id="registerModal">
+<div class="register-container">
+<span class="close" onclick="closeModals()">×</span>
+<div class="register-header">
+<h1>ATLANTIC CITY</h1>
+<span>CASINO &amp; SPORTS</span>
+</div>
+<div class="steps">
+<div class="step active">1</div>
+<div class="line"></div>
+<div class="step">2</div>
+<div class="line"></div>
+<div class="step">3</div>
+</div>
+<h2>Regístrate</h2>
+<p class="subtitle">Completa tus datos personales:</p>
+<form class="register-form">
+<input placeholder="Nombre" type="text"/>
+<input placeholder="DNI" type="text"/>
+<input placeholder="Crear clave" type="password"/>
+<input placeholder="Confirmar clave" type="password"/>
+<label class="terms">
+<input type="checkbox"/> Acepto los términos
+      </label>
+<button class="btn-next" type="button">SIGUIENTE</button>
+<p class="login-link">
+        ¿Ya tienes una cuenta? <a href="#" onclick="openLogin(); return false;">Inicia sesión</a>
+</p>
+</form>
+</div>
+</div>
+<!-- =========================
+        FOOTER
+========================= -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- 1) Logo + redes -->
+    <div class="footer-col">
+      <h2 class="footer-logo">ATLANTIC CITY</h2>
+
+      <div class="footer-social">
+        <a href="#" class="social-gold" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="#" class="social-gold" aria-label="X">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+        <a href="#" class="social-gold" aria-label="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+        <a href="#" class="social-gold" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- 2) Nosotros -->
+    <div class="footer-col">
+      <h4>Nosotros</h4>
+      <a href="sobre-nosotros.html">¿Qué es Atlantic City?</a>
+      <a href="#">Casino online</a>
+      <a href="#">Sports</a>
+    </div>
+
+    <!-- 3) Legales (si quieres, si no lo usas lo puedes borrar) -->
+    <div class="footer-col">
+      <h4>Legales</h4>
+      <a href="#">Design</a>
+      <a href="#">Prototyping</a>
+      <a href="#">Development features</a>
+      <a href="#">Design systems</a>
+      <a href="#">Collaboration features</a>
+      <a href="#">Design process</a>
+      <a href="#">FigJam</a>
+    </div>
+
+    <!-- 4) Ayuda -->
+    <div class="footer-col">
+  <h4>Ayuda</h4>
+  <p>📞 Tel: 01 902-0099</p>
+  <p>💬 WhatsApp: 01 902-0099</p>
+  <p>📧 Correo: soporte@atlanticcity.com</p>
+  <p>⏰ Atención: 24/7</p>
+  <a href="soporte.html#faq">❓ Preguntas frecuentes</a>
+  <a href="#">🛡️ Juego responsable</a>
+  <a href="#">🔒 Seguridad y privacidad</a>
+  <a href="#">🧾 Libro de reclamaciones</a>
+</div>
+
+  </div>
+</footer>
+<!-- ===== CONEXIÓN JAVASCRIPT (ESTO VA AL FINAL DEL HTML) ===== -->
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Iniciar sesión | Atlantic City</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-page">
+  <main class="login-wrap">
+    <div class="login-top">
+      <div class="login-mark" aria-hidden="true"></div>
+      <div>
+        <div class="login-brand">Atlantic City</div>
+        <div class="login-subbrand">Acceso al sistema</div>
+      </div>
+    </div>
+
+    <section class="login-card" aria-label="Formulario de acceso">
+      <h1>Bienvenido de nuevo</h1>
+      <p class="login-desc">Inicia sesión para continuar. Estilo inspirado en el mar y el neón del paseo.</p>
+
+      <form id="loginForm" class="login-form" autocomplete="on">
+       <div class="form-group">
+  <label for="loginUser">Usuario</label>
+  <input id="loginUser" name="user" type="text" placeholder="Escribe tu usuario" required />
+</div>
+
+<div class="form-group">
+  <label for="loginPass">Contraseña</label>
+  <input id="loginPass" name="pass" type="password" placeholder="Escribe tu contraseña" required />
+</div>
+        <div class="login-row">
+          <a class="login-link" href="#" onclick="return false;">¿Olvidaste tu contraseña?</a>
+          <a class="login-link" href="#" onclick="showRegisterFromLogin(); return false;">Crear cuenta</a>
+        </div>
+
+        <p id="loginMsg" class="login-msg" aria-live="polite"></p>
+
+        <button class="login-btn" type="submit">Entrar</button>
+
+        <!-- Botón solicitado: mismo inicio de sesión, solo se agrega este botón abajo -->
+        <button id="loginRegisterBtn" class="login-btn secondary" type="button">Registarse</button>
+      </form>
+
+      <!-- Formulario de registro (antes estaba en el botón de registrarse de la página principal) -->
+      <section id="registerInline" class="register-inline" aria-label="Formulario de registro" hidden>
+        <div class="register-container inline">
+
+  <!-- Botón cerrar -->
+  <button class="register-close" onclick="closeRegisterFromLogin()">✕</button>
+
+  <div class="register-header">
+
+            <h1>ATLANTIC CITY</h1>
+            <span>CASINO &amp; SPORTS</span>
+          <div class="steps steps-hide-on-login">
+  <div class="step active">1</div>
+  <div class="line"></div>
+  <div class="step">2</div>
+  <div class="line"></div>
+  <div class="step">3</div>
+</div>
+          <h2>Regístrate</h2>
+          <p class="subtitle">Completa tus datos personales:</p>
+
+          <form id="registerForm" class="register-form" autocomplete="on">
+            <input id="regUser" placeholder="Nombres" type="text" required />
+            <input id="regUser" placeholder="Apellidos" type="text" required />
+            <input id="regDni" placeholder="Celular" type=" 09 902-0099" required />
+            <input id="regDni" placeholder="Correo" type="atlantic@gmail.com" required />
+            <input id="regDni" placeholder="DNI" type="text" required />
+            <input id="regPass" placeholder="Crear clave" type="password" required />
+            <input id="regPass2" placeholder="Confirmar clave" type="password" required />
+            <label class="terms">
+              <input id="regTerms" type="checkbox" required /> Acepto los términos
+            </label>
+            <p id="registerMsg" class="login-msg" aria-live="polite"></p>
+            <button class="btn-next" type="submit">CREAR CUENTA</button>
+            <p class="login-link">
+              ¿Ya tienes una cuenta? <a href="#" onclick="showLoginFromRegister(); return false;">Inicia sesión</a>
+            </p>
+          </form>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
